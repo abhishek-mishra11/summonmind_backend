@@ -1,0 +1,37 @@
+{
+  "schema": {
+    "version": 1,
+    "fields": {
+      "firstName": "string",
+      "lastName": "string",
+      "age": "number",
+      "isActive": "boolean"
+    },
+    "computed": {
+      "fullName": "{{firstName}} {{lastName}}",
+      "greeting": "Hello {{fullName}}"
+    }
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "level": "field",
+      "field": "age",
+      "condition": "value >= 18",
+      "action": "validate"
+    },
+    {
+      "id": "r2",
+      "level": "field",
+      "field": "isActive",
+      "condition": "value == True",
+      "action": "validate"
+    }
+  ],
+  "data": {
+    "firstName": "Abhishek",
+    "lastName": "Mishra",
+    "age": 25,
+    "isActive": true
+  }
+}
